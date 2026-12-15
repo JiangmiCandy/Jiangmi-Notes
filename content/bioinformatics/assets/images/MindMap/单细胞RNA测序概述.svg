@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2225" height="1306" viewBox="0 0 2225 1306">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4f8fc"/>
+      <stop offset="100%" stop-color="#e8f1fa"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1e3a5f" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bgGrad)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M 959 653 C 929 653, 929 122, 899 122" stroke="#3b76b8" stroke-width="2.4"/>
+    <path d="M 959 653 C 929 653, 929 385, 899 385" stroke="#3b76b8" stroke-width="2.4"/>
+    <path d="M 959 653 C 929 653, 929 825, 899 825" stroke="#3b76b8" stroke-width="2.4"/>
+    <path d="M 959 653 C 929 653, 929 1172, 899 1172" stroke="#3b76b8" stroke-width="2.4"/>
+    <path d="M 1191 653 C 1221 653, 1221 653, 1251 653" stroke="#3b76b8" stroke-width="2.4"/>
+    <path d="M 814 122 C 793 122, 793 80, 772 80" stroke="#6b99cc" stroke-width="1.8"/>
+    <path d="M 814 122 C 793 122, 793 131, 772 131" stroke="#6b99cc" stroke-width="1.8"/>
+    <path d="M 814 122 C 793 122, 793 173, 772 173" stroke="#6b99cc" stroke-width="1.8"/>
+    <path d="M 768 385 C 747 385, 747 322, 726 322" stroke="#6b99cc" stroke-width="1.8"/>
+    <path d="M 609 322 C 588 322, 588 229, 567 229" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 609 322 C 588 322, 588 271, 567 271" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 609 322 C 588 322, 588 364, 567 364" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 489 364 C 468 364, 468 313, 447 313" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 489 364 C 468 364, 468 355, 447 355" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 489 364 C 468 364, 468 406, 447 406" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 768 385 C 747 385, 747 499, 726 499" stroke="#6b99cc" stroke-width="1.8"/>
+    <path d="M 648 499 C 627 499, 627 457, 606 457" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 648 499 C 627 499, 627 499, 606 499" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 648 499 C 627 499, 627 541, 606 541" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 814 825 C 793 825, 793 615, 772 615" stroke="#6b99cc" stroke-width="1.8"/>
+    <path d="M 814 825 C 793 825, 793 780, 772 780" stroke="#6b99cc" stroke-width="1.8"/>
+    <path d="M 668 780 C 647 780, 647 738, 626 738" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 575 738 C 554 738, 554 675, 533 675" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 575 738 C 554 738, 554 717, 533 717" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 575 738 C 554 738, 554 759, 533 759" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 575 738 C 554 738, 554 801, 533 801" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 668 780 C 647 780, 647 843, 626 843" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 668 780 C 647 780, 647 885, 626 885" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 537 885 C 516 885, 516 885, 495 885" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 814 825 C 793 825, 793 948, 772 948" stroke="#6b99cc" stroke-width="1.8"/>
+    <path d="M 694 948 C 673 948, 673 927, 652 927" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 694 948 C 673 948, 673 969, 652 969" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 814 825 C 793 825, 793 1032, 772 1032" stroke="#6b99cc" stroke-width="1.8"/>
+    <path d="M 694 1032 C 673 1032, 673 1011, 652 1011" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 694 1032 C 673 1032, 673 1053, 652 1053" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 738 1172 C 717 1172, 717 1130, 696 1130" stroke="#6b99cc" stroke-width="1.8"/>
+    <path d="M 645 1130 C 624 1130, 624 1109, 603 1109" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 645 1130 C 624 1130, 624 1151, 603 1151" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 738 1172 C 717 1172, 717 1214, 696 1214" stroke="#6b99cc" stroke-width="1.8"/>
+    <path d="M 645 1214 C 624 1214, 624 1193, 603 1193" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 645 1214 C 624 1214, 624 1235, 603 1235" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1367 653 C 1388 653, 1388 212, 1409 212" stroke="#6b99cc" stroke-width="1.8"/>
+    <path d="M 1500 212 C 1521 212, 1521 170, 1542 170" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1500 212 C 1521 212, 1521 212, 1542 212" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1500 212 C 1521 212, 1521 254, 1542 254" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1367 653 C 1388 653, 1388 464, 1409 464" stroke="#6b99cc" stroke-width="1.8"/>
+    <path d="M 1487 464 C 1508 464, 1508 296, 1529 296" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1487 464 C 1508 464, 1508 338, 1529 338" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1487 464 C 1508 464, 1508 380, 1529 380" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1487 464 C 1508 464, 1508 422, 1529 422" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1487 464 C 1508 464, 1508 464, 1529 464" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1487 464 C 1508 464, 1508 506, 1529 506" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1487 464 C 1508 464, 1508 590, 1529 590" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1633 590 C 1654 590, 1654 548, 1675 548" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1633 590 C 1654 590, 1654 590, 1675 590" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1633 590 C 1654 590, 1654 632, 1675 632" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1766 632 C 1787 632, 1787 632, 1808 632" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1367 653 C 1388 653, 1388 800, 1409 800" stroke="#6b99cc" stroke-width="1.8"/>
+    <path d="M 1500 800 C 1521 800, 1521 674, 1542 674" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1500 800 C 1521 800, 1521 716, 1542 716" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1500 800 C 1521 800, 1521 758, 1542 758" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1500 800 C 1521 800, 1521 800, 1542 800" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1500 800 C 1521 800, 1521 842, 1542 842" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1500 800 C 1521 800, 1521 884, 1542 884" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1500 800 C 1521 800, 1521 926, 1542 926" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1367 653 C 1388 653, 1388 1052, 1409 1052" stroke="#6b99cc" stroke-width="1.8"/>
+    <path d="M 1487 1052 C 1508 1052, 1508 968, 1529 968" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1487 1052 C 1508 1052, 1508 1073, 1529 1073" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1742 1073 C 1763 1073, 1763 1010, 1784 1010" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1742 1073 C 1763 1073, 1763 1052, 1784 1052" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1742 1073 C 1763 1073, 1763 1094, 1784 1094" stroke="#93b4d8" stroke-width="1.3"/>
+    <path d="M 1742 1073 C 1763 1073, 1763 1136, 1784 1136" stroke="#93b4d8" stroke-width="1.3"/>
+  </g>
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Segoe UI, sans-serif">
+    <rect x="959" y="626" width="232" height="54" rx="10" fill="#2b6cb0" filter="url(#shadow)"/>
+    <text x="1075" y="660" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="700">单细胞RNA测序概述</text>
+    <rect x="814" y="103.5" width="85" height="37" rx="8" fill="#ffffff" stroke="#3b76b8" stroke-width="2" filter="url(#shadow)"/>
+    <text x="856.5" y="124.3" text-anchor="middle" fill="#1a365d" font-size="15" font-weight="700">1. 引言</text>
+    <rect x="374" y="56" width="398" height="48" rx="6" fill="#f8fbff" stroke="#93b8df" stroke-width="1.2"/>
+    <text x="573" y="73.0" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">单细胞RNA测序（scRNA-seq）揭示单细胞水平上的RNA转录异</text>
+    <text x="573" y="91.0" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">质性</text>
+    <rect x="509" y="116" width="263" height="30" rx="6" fill="#f8fbff" stroke="#93b8df" stroke-width="1.2"/>
+    <text x="640.5" y="133.1" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">用于健康、疾病研究以及细胞图谱的构建</text>
+    <rect x="502" y="158" width="270" height="30" rx="6" fill="#f8fbff" stroke="#93b8df" stroke-width="1.2"/>
+    <text x="637" y="175.1" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">2009年Tang等人首次实现单细胞RNA测序</text>
+    <rect x="768" y="366.5" width="131" height="37" rx="8" fill="#ffffff" stroke="#3b76b8" stroke-width="2" filter="url(#shadow)"/>
+    <text x="833.5" y="387.3" text-anchor="middle" fill="#1a365d" font-size="15" font-weight="700">2. 技术与方法</text>
+    <rect x="609" y="307" width="117" height="30" rx="6" fill="#f8fbff" stroke="#93b8df" stroke-width="1.2"/>
+    <text x="667.5" y="324.1" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">高通量技术进展</text>
+    <rect x="348" y="214" width="219" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="457.5" y="231.1" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">FACS、微流控技术、激光微切割</text>
+    <rect x="416" y="256" width="151" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="491.5" y="273.1" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">Illumina、BGISEQ</text>
+    <rect x="489" y="349" width="78" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="528" y="366.1" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">关键方法</text>
+    <rect x="316" y="298" width="131" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="381.5" y="315.1" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">使用UMI减少偏差</text>
+    <rect x="106" y="340" width="341" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="276.5" y="357.1" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">基于IVT（体外转录）的方法：CEL-seq、MARS-seq</text>
+    <rect x="56" y="382" width="391" height="48" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="251.5" y="399.1" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">基于PCR的方法：Smart-seq、Smart-seq2、Fluidigm C1、</text>
+    <text x="251.5" y="417.1" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">Drop-seq、10x Genomics...</text>
+    <rect x="648" y="484" width="78" height="30" rx="6" fill="#f8fbff" stroke="#93b8df" stroke-width="1.2"/>
+    <text x="687" y="501.1" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">实验流程</text>
+    <rect x="475" y="442" width="131" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="540.5" y="459.1" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">避免转录应激反应</text>
+    <rect x="481" y="484" width="125" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="543.5" y="501.1" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">cDNA合成与扩增</text>
+    <rect x="489" y="526" width="117" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="547.5" y="543.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">文库构建与测序</text>
+    <rect x="814" y="806.5" width="85" height="37" rx="8" fill="#ffffff" stroke="#3b76b8" stroke-width="2" filter="url(#shadow)"/>
+    <text x="856.5" y="827.3" text-anchor="middle" fill="#1a365d" font-size="15" font-weight="700">4. 应用</text>
+    <rect x="376" y="582" width="396" height="66" rx="6" fill="#f8fbff" stroke="#93b8df" stroke-width="1.2"/>
+    <text x="574" y="599.0" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">（A）发育（B）免疫学（C）糖尿病（D）微生物学（E）</text>
+    <text x="574" y="617.0" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">SARS-CoV-2（F）癌症生物学（G）血管生物学（H）神经生物</text>
+    <text x="574" y="635.0" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">学（I）临床诊断</text>
+    <rect x="668" y="765" width="104" height="30" rx="6" fill="#f8fbff" stroke="#93b8df" stroke-width="1.2"/>
+    <text x="720" y="782.0" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">生物医学研究</text>
+    <rect x="575" y="723" width="51" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="600.5" y="740.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">肿瘤</text>
+    <rect x="416" y="660" width="117" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="474.5" y="677.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">免疫细胞的改变</text>
+    <rect x="455" y="702" width="78" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="494" y="719.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">细胞通讯</text>
+    <rect x="429" y="744" width="104" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="481" y="761.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">异质性与进化</text>
+    <rect x="469" y="786" width="64" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="501" y="803.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">耐药性</text>
+    <rect x="425" y="828" width="201" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="525.5" y="845.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">糖尿病的 β 细胞发育和病理学</text>
+    <rect x="537" y="870" width="89" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="581.5" y="887.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">COVID-19</text>
+    <rect x="258" y="870" width="237" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="376.5" y="887.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">诱导了一种独特的免疫细胞信号传导</text>
+    <rect x="694" y="933" width="78" height="30" rx="6" fill="#f8fbff" stroke="#93b8df" stroke-width="1.2"/>
+    <text x="733" y="950.0" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">植物研究</text>
+    <rect x="482" y="912" width="170" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="567" y="929.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">模式物种：拟南芥、水稻</text>
+    <rect x="521" y="954" width="131" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="586.5" y="971.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">植物细胞图谱计划</text>
+    <rect x="694" y="1017" width="78" height="30" rx="6" fill="#f8fbff" stroke="#93b8df" stroke-width="1.2"/>
+    <text x="733" y="1034.0" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">新兴方向</text>
+    <rect x="378" y="996" width="274" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="515" y="1013.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">多组学整合：scATAC-seq、空间转录组学</text>
+    <rect x="454" y="1038" width="198" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="553" y="1055.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">CRISPR结合：Perturb-seq</text>
+    <rect x="738" y="1153.5" width="161" height="37" rx="8" fill="#ffffff" stroke="#3b76b8" stroke-width="2" filter="url(#shadow)"/>
+    <text x="818.5" y="1174.3" text-anchor="middle" fill="#1a365d" font-size="15" font-weight="700">5. 挑战与未来方向</text>
+    <rect x="645" y="1115" width="51" height="30" rx="6" fill="#f8fbff" stroke="#93b8df" stroke-width="1.2"/>
+    <text x="670.5" y="1132.0" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">挑战</text>
+    <rect x="539" y="1094" width="64" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="571" y="1111.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">高成本</text>
+    <rect x="446" y="1136" width="157" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="524.5" y="1153.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">数据复杂性与批次效应</text>
+    <rect x="645" y="1199" width="51" height="30" rx="6" fill="#f8fbff" stroke="#93b8df" stroke-width="1.2"/>
+    <text x="670.5" y="1216.0" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">未来</text>
+    <rect x="499" y="1178" width="104" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="551" y="1195.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">空间转录组学</text>
+    <rect x="486" y="1220" width="117" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="544.5" y="1237.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">临床诊断的整合</text>
+    <rect x="1251" y="634.5" width="116" height="37" rx="8" fill="#ffffff" stroke="#3b76b8" stroke-width="2" filter="url(#shadow)"/>
+    <text x="1309" y="655.3" text-anchor="middle" fill="#1a365d" font-size="15" font-weight="700">3. 数据分析</text>
+    <rect x="1409" y="197" width="91" height="30" rx="6" fill="#f8fbff" stroke="#93b8df" stroke-width="1.2"/>
+    <text x="1454.5" y="214.1" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">数据预处理</text>
+    <rect x="1542" y="155" width="234" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1659" y="172.1" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">质量控制：FastQC、Cell Ranger</text>
+    <rect x="1542" y="197" width="158" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1621" y="214.1" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">比对：STAR、Tophat</text>
+    <rect x="1542" y="239" width="137" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1610.5" y="256.1" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">定量：cellranger</text>
+    <rect x="1409" y="449" width="78" height="30" rx="6" fill="#f8fbff" stroke="#93b8df" stroke-width="1.2"/>
+    <text x="1448" y="466.1" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">常规分析</text>
+    <rect x="1529" y="281" width="216" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1637" y="298.1" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">过滤：Seurat、scran、scanpy</text>
+    <rect x="1529" y="323" width="174" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1616" y="340.1" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">归一化：scran、SCnorm</text>
+    <rect x="1529" y="365" width="212" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1635" y="382.1" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">检测高变基因：Seurat、scran</text>
+    <rect x="1529" y="407" width="322" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1690" y="424.1" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">批次效应处理：deepMNN(新)、Harmony、Seurat</text>
+    <rect x="1529" y="449" width="182" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1620" y="466.1" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">降维：PCA、Umap、tSNE</text>
+    <rect x="1529" y="491" width="148" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1603" y="508.1" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">聚类：Seurat、SC3</text>
+    <rect x="1529" y="575" width="104" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1581" y="592.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">细胞类型注释</text>
+    <rect x="1675" y="533" width="78" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1714" y="550.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">自动注释</text>
+    <rect x="1675" y="575" width="78" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1714" y="592.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">手动注释</text>
+    <rect x="1675" y="617" width="91" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1720.5" y="634.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">湿实验验证</text>
+    <rect x="1808" y="617" width="144" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1880" y="634.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">免疫荧光和免疫组化</text>
+    <rect x="1409" y="785" width="91" height="30" rx="6" fill="#f8fbff" stroke="#93b8df" stroke-width="1.2"/>
+    <text x="1454.5" y="802.0" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">探索性分析</text>
+    <rect x="1542" y="659" width="104" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1594" y="676.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">差异表达分析</text>
+    <rect x="1542" y="701" width="157" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1620.5" y="718.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">富集分析：GO、KEGG</text>
+    <rect x="1542" y="743" width="60" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1572" y="760.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">GSVA</text>
+    <rect x="1542" y="785" width="320" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1702" y="802.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">转录因子分析：pySCENIC、IRIS3（网页工具）</text>
+    <rect x="1542" y="827" width="157" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1620.5" y="844.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">拟时序分析：Monocle</text>
+    <rect x="1542" y="869" width="278" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1681" y="886.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">细胞通讯分析：CellChat、CellPhoneDB</text>
+    <rect x="1542" y="911" width="303" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1693.5" y="928.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">细胞周期：Seurat的CellCycleScoring 函数</text>
+    <rect x="1409" y="1037" width="78" height="30" rx="6" fill="#f8fbff" stroke="#93b8df" stroke-width="1.2"/>
+    <text x="1448" y="1054.0" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">可选分析</text>
+    <rect x="1529" y="953" width="270" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1664" y="970.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">scRNA-seq 和 CRISPR 筛选的联合应用</text>
+    <rect x="1529" y="1058" width="213" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1635.5" y="1075.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">scRNAseq 和多组学的综合分析</text>
+    <rect x="1784" y="995" width="373" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1970.5" y="1012.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">scATAC-sEquation（单细胞染色质可及性和转录组测序）</text>
+    <rect x="1784" y="1037" width="329" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1948.5" y="1054.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">scMT-sEquation（单细胞甲基化组和转录组测序）</text>
+    <rect x="1784" y="1079" width="385" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1976.5" y="1096.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">CITE-sEquation（通过测序对转录组和表位进行细胞索引）</text>
+    <rect x="1784" y="1121" width="91" height="30" rx="6" fill="#ffffff" stroke="#c7daee" stroke-width="1.2"/>
+    <text x="1829.5" y="1138.0" text-anchor="middle" fill="#2d3748" font-size="13" font-weight="400">空间转录组</text>
+  </g>
+</svg>
