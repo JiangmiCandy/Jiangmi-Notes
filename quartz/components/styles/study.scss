@@ -1,0 +1,177 @@
+.study-panel {
+  margin-block: 1.25rem;
+  padding: clamp(0.8rem, 3vw, 1.25rem);
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+  accent-color: var(--secondary);
+
+  strong,
+  output {
+    color: var(--dark);
+  }
+
+  label,
+  .study-question strong {
+    display: block;
+  }
+
+  .study-row,
+  .study-actions,
+  .study-toggle {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .study-row {
+    justify-content: space-between;
+  }
+
+  .study-actions,
+  .study-question,
+  .study-result,
+  > label + label,
+  > strong + label {
+    margin-top: 0.8rem;
+  }
+
+  input[type="range"],
+  progress {
+    display: block;
+    width: 100%;
+    margin: 0;
+  }
+
+  input[type="range"] {
+    height: 2rem;
+    cursor: pointer;
+  }
+
+  progress {
+    height: 0.75rem;
+    margin-block: 0.45rem;
+  }
+
+  .study-toggle {
+    min-height: 44px;
+    cursor: pointer;
+  }
+
+  input[type="checkbox"] {
+    margin: 0;
+    transform: none;
+    cursor: pointer;
+  }
+
+  .study-result {
+    border-inline-start: 3px solid var(--tertiary);
+    padding: 0.65rem 0.85rem;
+    background: var(--highlight);
+  }
+
+  button,
+  select {
+    font: inherit;
+    color: var(--dark);
+    background: var(--light);
+    border: 1px solid var(--gray);
+    border-radius: 6px;
+    min-height: 44px;
+    padding: 0.4rem 0.75rem;
+    cursor: pointer;
+    max-width: 100%;
+  }
+
+  button:disabled,
+  button[aria-disabled="true"] {
+    cursor: default;
+  }
+
+  .study-actions button {
+    flex: 1 0 6rem;
+
+    &:disabled {
+      color: var(--darkgray);
+      opacity: 0.6;
+      border-color: var(--lightgray);
+    }
+  }
+
+  @media (max-width: 520px) {
+    .study-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .study-options {
+    display: grid;
+    gap: 0.45rem;
+    margin-top: 0.75rem;
+
+    button {
+      text-align: start;
+
+      b {
+        display: inline-block;
+        min-width: 1.6em;
+        color: var(--secondary);
+      }
+    }
+  }
+
+  button[aria-pressed="true"],
+  button:enabled:hover {
+    border-color: var(--secondary);
+    background: var(--highlight);
+  }
+
+  button[aria-pressed="true"] {
+    box-shadow: inset 3px 0 var(--secondary);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--secondary);
+    outline-offset: 2px;
+  }
+
+  @media print {
+    display: none;
+  }
+}
+
+body[data-slug^="physiology/"] article {
+  html[saved-theme="dark"] & img[src*="/assets/diagrams/"] {
+    filter: invert(0.92) hue-rotate(180deg);
+  }
+
+  a.internal:has(> img) {
+    display: block;
+    padding: 0;
+    background: none;
+    cursor: zoom-in;
+  }
+
+  img[src*="/assets/diagrams/"] {
+    display: block;
+    margin: 1rem auto;
+    height: auto;
+    content-visibility: visible;
+  }
+
+  @media (max-width: 600px) {
+    .table-container > table {
+      margin-inline: 0;
+      th,
+      td {
+        min-width: 3em;
+        padding-inline: 0.4rem;
+        overflow-wrap: anywhere;
+      }
+    }
+  }
+}

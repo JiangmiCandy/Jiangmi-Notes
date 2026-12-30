@@ -6,6 +6,7 @@ title: Jiangmi Notes
 
 ## 课程复习
 
+- [生理学期末复习](./physiology/)
 - [病理学期末复习](./pathology/)
 - [人体寄生虫学复习笔记](./parasitology/)
 - [毛泽东思想和中国特色社会主义理论体系概论期末复习](./maogai/)

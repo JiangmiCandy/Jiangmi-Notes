@@ -1,0 +1,630 @@
+{
+  "schemaVersion": 1,
+  "subject": "生理学",
+  "questions": [
+    {
+      "id": "PHY-001",
+      "chapter": 1,
+      "stem": "体温升高引起出汗增加，使体温下降，属于哪类机制？",
+      "options": [
+        {
+          "id": "A",
+          "text": "正反馈"
+        },
+        {
+          "id": "B",
+          "text": "负反馈"
+        },
+        {
+          "id": "C",
+          "text": "前馈"
+        },
+        {
+          "id": "D",
+          "text": "自身调节"
+        }
+      ],
+      "answer": "B",
+      "explanation": "效应抵消原始变化，稳定受控量。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-002",
+      "chapter": 1,
+      "stem": "刺激强度略低于阈强度，最可能出现？",
+      "options": [
+        {
+          "id": "A",
+          "text": "必然动作电位"
+        },
+        {
+          "id": "B",
+          "text": "局部电位"
+        },
+        {
+          "id": "C",
+          "text": "不应期"
+        },
+        {
+          "id": "D",
+          "text": "全或无收缩"
+        }
+      ],
+      "answer": "B",
+      "explanation": "局部电位具有等级性和总和特性，达到阈值才触发动作电位。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-003",
+      "chapter": 2,
+      "stem": "抑制Na⁺-K⁺泵后较长时间，最可能发生？",
+      "options": [
+        {
+          "id": "A",
+          "text": "细胞内Na⁺积累"
+        },
+        {
+          "id": "B",
+          "text": "细胞内K⁺升高"
+        },
+        {
+          "id": "C",
+          "text": "Na⁺梯度增强"
+        },
+        {
+          "id": "D",
+          "text": "静息电位绝对值必然增大"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Na⁺主动排出减少、K⁺主动摄入减少，跨膜离子梯度逐渐减弱。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-004",
+      "chapter": 2,
+      "stem": "神经动作电位绝对不应期主要原因？",
+      "options": [
+        {
+          "id": "A",
+          "text": "K⁺通道关闭"
+        },
+        {
+          "id": "B",
+          "text": "Na⁺通道失活"
+        },
+        {
+          "id": "C",
+          "text": "Na⁺泵停止"
+        },
+        {
+          "id": "D",
+          "text": "细胞外Ca²⁺耗竭"
+        }
+      ],
+      "answer": "B",
+      "explanation": "失活的电压门控Na⁺通道需复极后恢复可用状态。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-005",
+      "chapter": 3,
+      "stem": "血浆白蛋白显著减少，最可能发生？",
+      "options": [
+        {
+          "id": "A",
+          "text": "晶体渗透压明显升高"
+        },
+        {
+          "id": "B",
+          "text": "胶体渗透压下降"
+        },
+        {
+          "id": "C",
+          "text": "血液黏度必然升高"
+        },
+        {
+          "id": "D",
+          "text": "红细胞生成直接停止"
+        }
+      ],
+      "answer": "B",
+      "explanation": "蛋白质尤其白蛋白维持血浆胶体渗透压，减少可促组织液积聚。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-006",
+      "chapter": 3,
+      "stem": "凝血酶的直接底物之一是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "纤维蛋白原"
+        },
+        {
+          "id": "B",
+          "text": "血红蛋白"
+        },
+        {
+          "id": "C",
+          "text": "肝素"
+        },
+        {
+          "id": "D",
+          "text": "组织因子"
+        }
+      ],
+      "answer": "A",
+      "explanation": "凝血酶裂解纤维蛋白原形成纤维蛋白，并参与凝血级联放大。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-007",
+      "chapter": 4,
+      "stem": "心室等容收缩期的瓣膜状态？",
+      "options": [
+        {
+          "id": "A",
+          "text": "房室瓣开、半月瓣关"
+        },
+        {
+          "id": "B",
+          "text": "都开"
+        },
+        {
+          "id": "C",
+          "text": "都关"
+        },
+        {
+          "id": "D",
+          "text": "房室瓣关、半月瓣开"
+        }
+      ],
+      "answer": "C",
+      "explanation": "心室压超过心房压但尚未超过动脉压。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-008",
+      "chapter": 4,
+      "stem": "突然站起导致动脉压短暂下降，反射性反应是？",
+      "options": [
+        {
+          "id": "A",
+          "text": "交感减弱"
+        },
+        {
+          "id": "B",
+          "text": "迷走增强"
+        },
+        {
+          "id": "C",
+          "text": "心率降低"
+        },
+        {
+          "id": "D",
+          "text": "交感增强"
+        }
+      ],
+      "answer": "D",
+      "explanation": "压力感受器放电减少，交感增强、迷走减弱，恢复血压。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-009",
+      "chapter": 4,
+      "stem": "心室肌不易发生强直收缩的原因？",
+      "options": [
+        {
+          "id": "A",
+          "text": "无Ca²⁺通道"
+        },
+        {
+          "id": "B",
+          "text": "有效不应期较长"
+        },
+        {
+          "id": "C",
+          "text": "无动作电位"
+        },
+        {
+          "id": "D",
+          "text": "肌球蛋白不能结合ATP"
+        }
+      ],
+      "answer": "B",
+      "explanation": "平台期使动作电位和有效不应期覆盖大部分收缩期。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-010",
+      "chapter": 5,
+      "stem": "肺泡表面活性物质减少，首先倾向于？",
+      "options": [
+        {
+          "id": "A",
+          "text": "肺顺应性增加"
+        },
+        {
+          "id": "B",
+          "text": "表面张力降低"
+        },
+        {
+          "id": "C",
+          "text": "肺泡更易萎陷"
+        },
+        {
+          "id": "D",
+          "text": "气道阻力必为零"
+        }
+      ],
+      "answer": "C",
+      "explanation": "表面活性物质降低表面张力，稳定小肺泡并提高肺顺应性。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-011",
+      "chapter": 5,
+      "stem": "运动时组织局部CO₂增加、pH下降，氧解离曲线如何变化？",
+      "options": [
+        {
+          "id": "A",
+          "text": "左移"
+        },
+        {
+          "id": "B",
+          "text": "右移"
+        },
+        {
+          "id": "C",
+          "text": "不变"
+        },
+        {
+          "id": "D",
+          "text": "变成直线"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bohr效应使Hb对O₂亲和力下降、组织释氧增加。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-012",
+      "chapter": 6,
+      "stem": "酸性食糜进入十二指肠，主要促进哪条通路？",
+      "options": [
+        {
+          "id": "A",
+          "text": "胃泌素→胃酸"
+        },
+        {
+          "id": "B",
+          "text": "促胰液素→胰液HCO₃⁻"
+        },
+        {
+          "id": "C",
+          "text": "胰高血糖素→胃酸"
+        },
+        {
+          "id": "D",
+          "text": "ADH→胃蛋白酶"
+        }
+      ],
+      "answer": "B",
+      "explanation": "S细胞受酸刺激分泌促胰液素，促进胰管碱性液体分泌。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-013",
+      "chapter": 6,
+      "stem": "胆汁对脂肪消化吸收的主要作用？",
+      "options": [
+        {
+          "id": "A",
+          "text": "直接水解甘油三酯"
+        },
+        {
+          "id": "B",
+          "text": "乳化并促进微胶粒形成"
+        },
+        {
+          "id": "C",
+          "text": "分解蛋白质"
+        },
+        {
+          "id": "D",
+          "text": "合成胃酸"
+        }
+      ],
+      "answer": "B",
+      "explanation": "胆盐有助于脂肪乳化和脂类消化产物运输，本身不是消化酶。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-014",
+      "chapter": 7,
+      "stem": "发热初期畏寒和寒战主要由于？",
+      "options": [
+        {
+          "id": "A",
+          "text": "调定点下降"
+        },
+        {
+          "id": "B",
+          "text": "调定点上升，当前体温低于新调定点"
+        },
+        {
+          "id": "C",
+          "text": "皮肤散热必然增强"
+        },
+        {
+          "id": "D",
+          "text": "甲状腺激素消失"
+        }
+      ],
+      "answer": "B",
+      "explanation": "调定点上移后，机体通过产热和减少散热追赶新的目标。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-015",
+      "chapter": 8,
+      "stem": "若肾小球囊内压升高，其他因素不变，GFR如何？",
+      "options": [
+        {
+          "id": "A",
+          "text": "增加"
+        },
+        {
+          "id": "B",
+          "text": "降低"
+        },
+        {
+          "id": "C",
+          "text": "不变"
+        },
+        {
+          "id": "D",
+          "text": "一定为零"
+        }
+      ],
+      "answer": "B",
+      "explanation": "囊内压抵抗滤过，升高会降低有效滤过压。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-016",
+      "chapter": 8,
+      "stem": "缺少ADH但髓质高渗梯度仍在，尿液改变？",
+      "options": [
+        {
+          "id": "A",
+          "text": "尿量少且浓"
+        },
+        {
+          "id": "B",
+          "text": "尿量多且稀"
+        },
+        {
+          "id": "C",
+          "text": "必然无尿"
+        },
+        {
+          "id": "D",
+          "text": "尿钾必为零"
+        }
+      ],
+      "answer": "B",
+      "explanation": "集合管水通透性低，不能有效利用髓质渗透梯度。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-017",
+      "chapter": 8,
+      "stem": "自由滤过物质清除率低于GFR意味着？",
+      "options": [
+        {
+          "id": "A",
+          "text": "净重吸收"
+        },
+        {
+          "id": "B",
+          "text": "净分泌"
+        },
+        {
+          "id": "C",
+          "text": "无法滤过"
+        },
+        {
+          "id": "D",
+          "text": "一定不排泄"
+        }
+      ],
+      "answer": "A",
+      "explanation": "排出量小于滤过量，提示经过肾小管后净重吸收。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-018",
+      "chapter": 9,
+      "stem": "视杆细胞接受光刺激时，膜电位怎么变？",
+      "options": [
+        {
+          "id": "A",
+          "text": "去极化"
+        },
+        {
+          "id": "B",
+          "text": "超极化"
+        },
+        {
+          "id": "C",
+          "text": "完全不变"
+        },
+        {
+          "id": "D",
+          "text": "产生典型动作电位"
+        }
+      ],
+      "answer": "B",
+      "explanation": "光激活PDE降低cGMP，关闭阳离子通道，使膜超极化。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-019",
+      "chapter": 10,
+      "stem": "同一突触短时间连续出现EPSP，可能导致？",
+      "options": [
+        {
+          "id": "A",
+          "text": "空间总和"
+        },
+        {
+          "id": "B",
+          "text": "时间总和"
+        },
+        {
+          "id": "C",
+          "text": "绝对不应期必然延长"
+        },
+        {
+          "id": "D",
+          "text": "突触前抑制"
+        }
+      ],
+      "answer": "B",
+      "explanation": "同一输入的连续突触后电位在时间上叠加。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-020",
+      "chapter": 10,
+      "stem": "肌梭Ia传入最直接兴奋哪类神经元？",
+      "options": [
+        {
+          "id": "A",
+          "text": "同名肌α运动神经元"
+        },
+        {
+          "id": "B",
+          "text": "拮抗肌α运动神经元"
+        },
+        {
+          "id": "C",
+          "text": "交感节后神经元"
+        },
+        {
+          "id": "D",
+          "text": "视神经元"
+        }
+      ],
+      "answer": "A",
+      "explanation": "牵张反射的同名肌兴奋支为单突触联系。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-021",
+      "chapter": 11,
+      "stem": "甲状腺靶腺功能原发性减退，典型反馈改变？",
+      "options": [
+        {
+          "id": "A",
+          "text": "T₃/T₄↓、TSH↑"
+        },
+        {
+          "id": "B",
+          "text": "T₃/T₄↑、TSH↑"
+        },
+        {
+          "id": "C",
+          "text": "两者都↑"
+        },
+        {
+          "id": "D",
+          "text": "TSH下降必然出现"
+        }
+      ],
+      "answer": "A",
+      "explanation": "靶腺激素下降解除负反馈，腺垂体TSH代偿升高。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-022",
+      "chapter": 11,
+      "stem": "高血糖后胰岛素分泌增强的主要机制？",
+      "options": [
+        {
+          "id": "A",
+          "text": "β细胞ATP下降"
+        },
+        {
+          "id": "B",
+          "text": "KATP通道开放"
+        },
+        {
+          "id": "C",
+          "text": "KATP通道关闭、去极化、Ca²⁺内流"
+        },
+        {
+          "id": "D",
+          "text": "膜持续超极化"
+        }
+      ],
+      "answer": "C",
+      "explanation": "葡萄糖代谢使ATP/ADP升高，关闭KATP，引发Ca²⁺依赖的胞吐。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-023",
+      "chapter": 12,
+      "stem": "正常月经周期中触发排卵的最直接激素变化？",
+      "options": [
+        {
+          "id": "A",
+          "text": "孕激素突然下降"
+        },
+        {
+          "id": "B",
+          "text": "LH峰"
+        },
+        {
+          "id": "C",
+          "text": "催乳素峰"
+        },
+        {
+          "id": "D",
+          "text": "ADH峰"
+        }
+      ],
+      "answer": "B",
+      "explanation": "排卵前持续高雌激素正反馈引起LH峰。",
+      "kind": "single"
+    },
+    {
+      "id": "PHY-024",
+      "chapter": 12,
+      "stem": "未受孕时月经来潮最直接原因？",
+      "options": [
+        {
+          "id": "A",
+          "text": "黄体退化、雌孕激素下降"
+        },
+        {
+          "id": "B",
+          "text": "hCG升高"
+        },
+        {
+          "id": "C",
+          "text": "LH一直维持峰值"
+        },
+        {
+          "id": "D",
+          "text": "催产素持续升高"
+        }
+      ],
+      "answer": "A",
+      "explanation": "黄体退化引起激素撤退，子宫内膜功能层脱落。",
+      "kind": "single"
+    }
+  ]
+}
